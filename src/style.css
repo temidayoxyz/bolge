@@ -10,8 +10,8 @@
   --foam: #F2F4F0;
   --foam-dim: #E6EAE4;
   --sand: #E4D7BE;
-  --signal: #E2572B;
-  --signal-deep: #C0441C;
+  --signal: #B23A18;
+  --signal-deep: #9A3315;
   --ink: #17222B;
   --ink-soft: #4F5E66;
   --line: rgba(23, 34, 43, 0.14);
@@ -261,16 +261,6 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   width: 100%;
 }
 
-.kicker {
-  font-size: 0.75rem;
-  letter-spacing: 0.24em;
-  color: var(--signal);
-  margin-bottom: 1.1rem;
-  font-weight: 700;
-}
-
-.hero .kicker { color: #F09070; }
-
 .hero h1 {
   font-size: clamp(3rem, 8vw, 6.2rem);
   color: var(--foam);
@@ -296,7 +286,6 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   padding: 1.4rem 1.7rem;
   display: grid;
   gap: 0.45rem;
-  -webkit-backdrop-filter: blur(6px);
   transform: rotate(1.5deg);
   min-width: 210px;
 }
@@ -440,8 +429,6 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   flex-direction: column;
   justify-content: center;
 }
-
-.spots-body .kicker { color: #F09070; }
 
 .spots-body h2 {
   font-size: clamp(2rem, 4vw, 3.2rem);
@@ -827,7 +814,7 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   gap: 1rem;
   flex-wrap: wrap;
   font-size: 0.78rem;
-  color: rgba(23, 34, 43, 0.55);
+  color: var(--ink-soft);
 }
 
 .footer-bottom .swell { color: var(--signal); font-weight: 700; }
