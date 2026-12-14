@@ -39,7 +39,7 @@ a { color: inherit; }
 
 h1, h2, h3 { font-family: var(--font-display); font-weight: 700; line-height: 1.08; letter-spacing: -0.01em; }
 
-h1 em, h2 em { font-style: italic; color: var(--signal); }
+h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 
 ::selection { background: var(--signal); color: var(--foam); }
 
@@ -100,11 +100,10 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
 
 .brand-name sup {
   font-family: var(--font-body);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   font-weight: 500;
   color: var(--signal);
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   margin-left: 0.4rem;
 }
 
@@ -121,7 +120,6 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
   font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--ink-soft);
   padding: 0.3rem 0;
   position: relative;
@@ -203,7 +201,6 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   padding: 0.95rem 2rem;
   border: 1px solid transparent;
   cursor: pointer;
@@ -253,7 +250,7 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(19, 42, 51, 0.92) 0%, rgba(19, 42, 51, 0.34) 55%, rgba(19, 42, 51, 0.5) 100%);
+  background: rgba(19,42,51,0.78);
 }
 
 .hero-content {
@@ -265,9 +262,8 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
 }
 
 .kicker {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.24em;
-  text-transform: uppercase;
   color: var(--signal);
   margin-bottom: 1.1rem;
   font-weight: 700;
@@ -301,16 +297,14 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
   display: grid;
   gap: 0.45rem;
   -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
   transform: rotate(1.5deg);
   min-width: 210px;
 }
 
 .board-label {
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: #F09070;
 }
 
@@ -325,10 +319,9 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
 .board-wave i, .board-wind i, .board-temp i {
   font-style: normal;
   font-family: var(--font-body);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: rgba(242, 244, 240, 0.7);
   margin-left: 0.4rem;
 }
@@ -413,10 +406,9 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
 
 .lmeta {
   display: block;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--sea);
 }
 
@@ -512,8 +504,7 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
 
 .page-hero {
   padding: 11rem 2rem 5.5rem;
-  border-bottom: 1px solid var(--line);
-  background: linear-gradient(180deg, #DCE6E4, var(--foam));
+  background: rgba(220,230,228,0.78);
 }
 
 .page-hero h1 {
@@ -523,8 +514,8 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
 
 .page-hero .lede { color: var(--ink-soft); max-width: 52ch; }
 
-.page-hero-spots { background: linear-gradient(180deg, #D8E2E4, var(--foam)); }
-.page-hero-contact { background: linear-gradient(180deg, #EADCD2, var(--foam)); }
+.page-hero-spots { background: rgba(216,226,228,0.78); }
+.page-hero-contact { background: rgba(234,220,210,0.78); }
 
 /* ── Courses ── */
 
@@ -542,16 +533,15 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
 
 .course-img { overflow: hidden; }
 
-.course-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 0.7s; }
+.course-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 300ms; }
 
 .course-row:hover .course-img img { transform: scale(1.04); }
 
 .c-tag {
   display: inline-block;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--foam);
   background: var(--sea);
   padding: 0.35rem 0.8rem;
@@ -581,9 +571,8 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
   color: var(--ink);
   min-width: 110px;
   display: inline-block;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
 }
 
 @media (max-width: 860px) { .course-row { grid-template-columns: 1fr; gap: 1.6rem; } }
@@ -653,7 +642,7 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
 
 .break-img { overflow: hidden; }
 
-.break-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 0.7s; }
+.break-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 300ms; }
 
 .break-row:hover .break-img img { transform: scale(1.04); }
 
@@ -662,10 +651,9 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
 .break-body p { color: var(--ink-soft); font-size: 0.92rem; margin-bottom: 0.9rem; }
 
 .break-meta {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--sea);
 }
 
@@ -723,9 +711,8 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
 .field { display: grid; gap: 0.4rem; }
 
 .field label {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--signal);
   font-weight: 700;
 }
@@ -745,7 +732,7 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--signal);
 }
 
@@ -778,8 +765,8 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
 
 .reveal {
   opacity: 0;
-  transform: translateY(26px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transform: translateY(12px);
+  transition: opacity 300ms ease, transform 300ms ease;
 }
 
 .reveal.visible { opacity: 1; transform: none; }
@@ -814,9 +801,8 @@ h1 em, h2 em { font-style: italic; color: var(--signal); }
 .footer-cols { display: flex; gap: 4rem; flex-wrap: wrap; }
 
 .footer-col h4 {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--signal);
   margin-bottom: 1rem;
   font-weight: 700;

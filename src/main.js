@@ -100,7 +100,7 @@ export function renderFooter() {
             <h4>Today</h4>
             <ul>
               <li><span style="color:var(--ink-soft)">1.2 m waves · 14 kn cross-shore</span></li>
-              <li><span style="color:var(--ink-soft)">16° water · bring everything you own</span></li>
+              <li><span style="color:var(--ink-soft)">16° water, bring everything you own</span></li>
             </ul>
           </div>
         </div>
